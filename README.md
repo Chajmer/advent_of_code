@@ -11,5 +11,5 @@ Solutions:
   - aoc_26:   4 python        ---  2 / 12 done
   - aoc_25:  23 python        --- 12 / 12 done
   - aoc_24:  48 python, 2 cpp --- 25 / 25 done
-  - aoc_23:  11 C#, 25 python --- 18 / 25 done
+  - aoc_23:  11 C#, 26 python --- 18 / 25 done
   - aoc_22:  14 python        ---  7 / 25 done
