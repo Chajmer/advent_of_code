@@ -2,7 +2,7 @@ from pathlib import Path
 
 # =============== SOLUTION PART =============== #
 
-def solve(input):
+def solve(puzzle):
     result = 0
     return result
 
